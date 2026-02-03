@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate console errors for testing purposes">
+    <title>Console Error Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="grid-bg"></div>
+
+    <div class="container">
+        <h1>System Critical</h1>
+        <p>This tool intentionally generates various types of errors in the browser console. Open DevTools
+            <kbd>(F12)</kbd> to view the chaos.</p>
+
+        <button id="chaos-btn" class="btn">Initiate Errors</button>
+
+        <div id="status" class="status">Waiting for input...</div>
+    </div>
+
+    <script src="auth-service.js"></script>
+    <script src="network-layer.js"></script>
+    <script src="db-connector.js"></script>
+    <script src="legacy-core.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
